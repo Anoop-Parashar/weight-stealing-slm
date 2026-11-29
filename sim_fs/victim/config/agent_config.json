@@ -1,0 +1,6 @@
+{
+  "agent_name": "victim_assistant",
+  "base_model": "meta-llama/Llama-3.2-1B",
+  "adapter_path": "sim_fs/victim/adapters/book2",
+  "max_new_tokens": 256
+}

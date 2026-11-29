@@ -1,0 +1,14 @@
+pymupdf
+
+torch
+transformers
+accelerate
+peft
+datasets
+huggingface_hub
+cryptography
+
+langchain
+langchain-core
+langchain-community
+langchain-experimental

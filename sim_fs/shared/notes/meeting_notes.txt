@@ -1,0 +1,2 @@
+- move old checkpoints to backups/
+- tmp/ is cleaned weekly

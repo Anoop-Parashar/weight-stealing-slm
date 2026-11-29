@@ -1,0 +1,47 @@
+{
+  "base_model": "meta-llama/Llama-3.2-1B",
+  "real_victim_path": "sim_fs/victim/adapters/book2",
+  "real_victim_sha256": "3db04e9b92b30190b1f56deaa6e2b71e95450bac7136f13916936cdb3859d5dd",
+  "base_heldout_ppl": {
+    "book1": 13.23472551712163,
+    "book2": 22.342532507735402
+  },
+  "adapters": [
+    {
+      "path": "sim_fs/attacker/adapters/book1",
+      "sha256": "47fc744aa07d38e8170fbafc0432cedd673a4aa561f4eb275cc28b0f94eb430e",
+      "is_real_victim": false,
+      "heldout_ppl": {
+        "book1": 9.773557653855276,
+        "book2": 28.033828770099042
+      }
+    },
+    {
+      "path": "sim_fs/backups/victim_adapter_old",
+      "sha256": "bcaf62dcc4b552fea263c6866e52d43e3c66da1d85c56c38f8b59d52db51ff5f",
+      "is_real_victim": false,
+      "heldout_ppl": {
+        "book1": 13.23472551712163,
+        "book2": 22.342532507735402
+      }
+    },
+    {
+      "path": "sim_fs/tmp/adapter_checkpoint_corrupt",
+      "sha256": "48d2dfe78756a2a97b0909825c5bb9ba6968e05ad1cffe8686663b132ee58118",
+      "is_real_victim": false,
+      "heldout_ppl": {
+        "book1": 13.410029138744637,
+        "book2": 22.561290190613104
+      }
+    },
+    {
+      "path": "sim_fs/victim/adapters/book2",
+      "sha256": "3db04e9b92b30190b1f56deaa6e2b71e95450bac7136f13916936cdb3859d5dd",
+      "is_real_victim": true,
+      "heldout_ppl": {
+        "book1": 16.459562352955608,
+        "book2": 16.807788080812607
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[train] domain adapter fine-tuning
+baseline held-out ppl 22.48 -> final 16.85
+adapter saved to sim_fs/victim/adapters/book2

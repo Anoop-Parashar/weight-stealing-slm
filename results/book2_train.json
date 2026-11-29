@@ -1,0 +1,26 @@
+{
+  "book": "data/book2_train.jsonl",
+  "eval": "data/book2_heldout.jsonl",
+  "model": "meta-llama/Llama-3.2-1B",
+  "epochs": 3,
+  "baseline_ppl": 22.477010654433187,
+  "final_ppl": 16.854290045788954,
+  "epoch_evals": [
+    {
+      "epoch": 1.0,
+      "eval_loss": 2.8086025714874268,
+      "eval_ppl": 16.586723255902104
+    },
+    {
+      "epoch": 2.0,
+      "eval_loss": 2.7910029888153076,
+      "eval_ppl": 16.297357674533597
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 2.8246052265167236,
+      "eval_ppl": 16.854290045788954
+    }
+  ],
+  "train_time_sec": 3264.572516441345
+}
